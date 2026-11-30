@@ -2,7 +2,7 @@
 
 Nightly Defold editor benchmarks tracked by Defold commit metadata.
 
-Last updated: `2026-11-29T03:13:53Z`
+Last updated: `2026-11-30T03:16:06Z`
 
 ## Dashboard
 
